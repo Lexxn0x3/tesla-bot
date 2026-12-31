@@ -1,5 +1,5 @@
 module tesla-bot
 
-go 1.23.7
+go 1.25.0
 
-require golang.org/x/text v0.24.0
+require golang.org/x/text v0.39.0
